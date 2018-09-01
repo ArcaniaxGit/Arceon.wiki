@@ -1,0 +1,44 @@
+
+## **Type Replace**
+
+`//typereplace [from] [to]`
+
+replaces one block type to another one.
+
+## **Boulder Brush**
+
+`/brush boulder <block> [size] [amount] [height]`
+
+Block = Worldedit Pattern
+
+Size = diameter of the rock
+Amount = smoothness from 0 to 5 (0 is low poly)
+Height = height of the rock
+
+Flags:
+ -h flag makes the rocks hollow
+ -f makes the rocks "fall" to the ground
+ 
+## Text Tool
+ 
+`//font [font] `
+
+If you want to use unicode for the text use the font "unicode"
+
+`//text <block> <size> <text>`
+
+Use 155 or quartzblock for the system to use slabs for more detailing 
+
+## River Tool
+
+`//river <start> <end> [decline]`
+
+Start and end are the depth.
+
+Decline is the steepness of the edges of the river (default = 1).
+
+Flags:
+ -w flag adds water to the river
+ -l flag adds lava to the river
+ -s flag smooths out the liquid
+ -n flag adds noise to the river shape
