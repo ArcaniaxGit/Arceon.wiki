@@ -3,11 +3,15 @@
 
 `//typereplace [from] [to]`
 
+`worldedit.typereplace`
+
 replaces one block type to another one.
 
 ## **Boulder Brush**
 
 `/brush boulder <block> [size] [amount] [height]`
+
+`worldedit.brush.boulder`
 
 Block = Worldedit Pattern
 
@@ -27,11 +31,15 @@ If you want to use unicode for the text use the font "unicode"
 
 `//text <block> <size> <text>`
 
+`worldedit.text`
+
 Use 155 or quartzblock for the system to use slabs for more detailing 
 
 ## River Tool
 
 `//river <start> <end> [decline]`
+
+`worldedit.river`
 
 Start and end are the depth.
 
