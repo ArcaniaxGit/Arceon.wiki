@@ -1,6 +1,7 @@
 ## **Revolve Tool and Brush**
 
 `//revolve <amount> [start] [end] [heightDiff] `
+
 `/brush revolve <amount> [start] [end] [heightDiff] `
 
 `worldedit.revolve`
