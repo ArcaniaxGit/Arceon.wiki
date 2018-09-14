@@ -1,3 +1,16 @@
+## **Revolve Tool and Brush**
+
+`//revolve <amount> [start] [end] [heightDiff] `
+`/brush revolve <amount> [start] [end] [heightDiff] `
+
+`worldedit.revolve`
+
+Start and end = angle of start and end in degrees.
+
+HeightDiff = Height difference between start and end.
+
+Flags:
+ -p flag makes the rotations regular polygon shapes
 
 ## **Type Replace**
 
