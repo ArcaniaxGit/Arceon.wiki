@@ -51,7 +51,7 @@ Use 155 or quartzblock for the system to use slabs for more detailing
 
 ## River Tool
 
-`//river <start> <end> [decline]`
+`//river <block> <start> <end> [decline]`
 
 `worldedit.river`
 
@@ -60,7 +60,5 @@ Start and end are the depth.
 Decline is the steepness of the edges of the river (default = 1).
 
 Flags:
- -w flag adds water to the river
- -l flag adds lava to the river
  -s flag smooths out the liquid
  -n flag adds noise to the river shape
