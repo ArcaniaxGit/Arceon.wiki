@@ -1,5 +1,7 @@
 ## **Revolve Tool and Brush**
 
+uses cuboid selection.
+
 `//revolve <amount> [start] [end] [heightDiff] `
 
 `/brush revolve <amount> [start] [end] [heightDiff] `
@@ -50,6 +52,8 @@ If you want to use unicode for the text use the font "unicode"
 Use 155 or quartzblock for the system to use slabs for more detailing 
 
 ## River Tool
+
+uses convex selection.
 
 `//river <block> <start> <end> [decline]`
 
