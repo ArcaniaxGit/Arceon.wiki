@@ -1,5 +1,34 @@
 # **[Arceon Download](https://www.patreon.com/arcaniax)**
 
+## **Wiki Command**
+
+`//wiki`
+
+## **Terrain generator Tool**
+
+uses cuboid selection.
+
+`//terragen [noiseType] [height] [zoom] [pattern]`
+
+**Possible noise types:**
+
+Simplex, Fractal, Billowy, Ridged, Euclidean, Natural and Poly
+
+**Flags:**
+    -e flag layers it on top of existing terrain. 
+   
+Usable on Euclidean, Manhattan and Natural:
+    -r flag randomizes the cellular noises. 
+ 
+Usable on Fractal, Billowy and Ridged:
+    -n flag adds more noise.
+
+## **Crop Brush**
+
+`/brush crop <size> <min> [max]`
+
+Min and max data values between 0 and 8.
+
 ## **Revolve Tool and Brush**
 
 uses cuboid selection.
@@ -14,7 +43,7 @@ Start and end = angle of start and end in degrees.
 
 HeightDiff = Height difference between start and end.
 
-Flags:
+**Flags:**
  -p flag makes the rotations regular polygon shapes
 
 ## **Type Replace**
@@ -65,6 +94,6 @@ Start and end are the depth.
 
 Decline is the steepness of the edges of the river (default = 1).
 
-Flags:
- -s flag smooths out the liquid
+**Flags:**
+ -s flag smooths out the liquid or snow layers
  -n flag adds noise to the river shape
