@@ -15,13 +15,16 @@ uses cuboid selection.
 Simplex, Fractal, Billowy, Ridged, Euclidean, Natural and Poly
 
 **Flags:**
-    -e flag layers it on top of existing terrain. 
+  
+-e flag layers it on top of existing terrain. 
    
 Usable on Euclidean, Manhattan and Natural:
-    -r flag randomizes the cellular noises. 
+    
+-r flag randomizes the cellular noises. 
  
 Usable on Fractal, Billowy and Ridged:
-    -n flag adds more noise.
+    
+-n flag adds more noise.
 
 ## **Crop Brush**
 
