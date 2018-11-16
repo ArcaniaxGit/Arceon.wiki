@@ -4,11 +4,21 @@
 
 `//wiki`
 
+## **Asset placer**
+`//assetplacer save [name]`
+`//assetplacer load [name]`
+`//assetplacer remove [name]`
+
+allows you to easily place down assets in any direction.
+
+Alias: `//ap`
+
+
 ## **Terrain generator Tool**
 
 uses cuboid selection.
 
-`//terragen [noiseType] [height] [zoom] [pattern]`
+`//terragen [noiseType] [height] [zoom] [wave] [pattern]`
 
 **Possible noise types:**
 
