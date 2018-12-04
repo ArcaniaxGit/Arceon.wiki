@@ -25,7 +25,9 @@ uses cuboid, sphere, cylinder and poly selections.
 Simplex, Fractal, Billowy, Ridged, Euclidean, Natural and Poly
 
 **Flags:**
+
 -v flag adds a vignette mask over the terragen which smooths out the edges.
+
 -e flag layers it on top of existing terrain. 
    
 Usable on Euclidean, Manhattan and Natural:
@@ -68,8 +70,11 @@ HeightDiff = Height difference between start and end.
 replaces one block type to another one.
 
 **Flags:**
+
  -f flag prevents fences and fencegates to be replaced.
+
  -b flag prevents regular blocks to be replaced. 
+
  -d flag prevents double and smooth slabs to be replaced. 
 
 ## **Boulder Brush**
@@ -85,9 +90,12 @@ Amount = smoothness from 0 to 5 (0 is low poly)
 Height = height of the rock
 Width = width of the rock
 
-Flags:
+**Flags:**
+
  -h flag makes the rocks hollow
+
  -f makes the rocks "fall" to the ground
+
  -a makes the rocks angled based on your orientation
  
 ## Text Tool
@@ -103,6 +111,7 @@ If you want to use unicode for the text use the font "unicode"
 Use 155 or quartzblock for the system to use slabs for more detailing 
 
 **Flags:**
+
   -c flag cycles the font after each use.
 
 ## River Tool
@@ -118,5 +127,7 @@ Start and end are the depth.
 Decline is the steepness of the edges of the river (default = 1).
 
 **Flags:**
+
  -s flag smooths out the liquid or snow layers
+
  -n flag adds noise to the river shape
