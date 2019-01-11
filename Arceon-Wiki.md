@@ -6,6 +6,10 @@
 
 ## **Loft tool**
 
+Item used: `paper`
+ > Left click = create new frame.
+ > Right click = add point to frame.
+
 `//loft clear | c` - clears loft selection.
 
 `//loft remove | r` - removes last point of loft selection.
