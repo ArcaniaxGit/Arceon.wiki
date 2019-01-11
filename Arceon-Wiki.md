@@ -4,6 +4,27 @@
 
 `//wiki`
 
+## **Loft tool**
+
+`//loft clear | c` - clears loft selection.
+
+`//loft remove | r` - removes last point of loft selection.
+
+**Flags:**
+ -c flag makes it remove the closest point instead.
+ 
+`//loft frame | f` - creates a new frame in your loft selection. 
+
+`//loft point | p` - creates a new frame in your loft selection. 
+
+ `//loft set | s <pattern> [count]` - fills in the selection.
+
+**Flags:**
+ -p flag makes it a low poly loft.
+ -o flag makes it only draw the outline unless [count] is specified. 
+
+![](https://i.imgur.com/vluvor0.gif)
+
 ## **Asset placer**
 `//assetplacer save [name]`
 `//assetplacer load [name]`
