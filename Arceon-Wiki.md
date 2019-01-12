@@ -20,7 +20,7 @@ Item used: `paper`
  
 `//loft frame | f` - creates a new frame in your loft selection. 
 
-`//loft point | p` - creates a new frame in your loft selection. 
+`//loft point | p` - adds a point to your last frame. 
 
  `//loft set | s <pattern> [count]` - fills in the selection.
 
