@@ -8,6 +8,7 @@
 
 Item used: `paper`
  > Left click = create new frame.
+
  > Right click = add point to frame.
 
 `//loft clear | c` - clears loft selection.
