@@ -1,4 +1,4 @@
-**[< 🏠](https://github.com/Brennian/Arceon/wiki)**
+**[🡄 back](https://github.com/Brennian/Arceon/wiki)**
 
 ***
 
