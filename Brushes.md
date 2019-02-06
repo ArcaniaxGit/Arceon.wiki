@@ -1,1 +1,56 @@
-Brushes here!
+> **[Crop brush](https://github.com/Brennian/Arceon/wiki/Brushes)**
+
+> **[Revolve brush](https://github.com/Brennian/Arceon/wiki/Brushes)**
+
+> **[Boulder brush](https://github.com/Brennian/Arceon/wiki/Brushes)**
+
+***
+
+## **Crop Brush**
+
+**Permission:** `worldedit.brush.crop`
+
+**`/brush crop <size> <min> [max]`**
+
+Min and max data values between 0 and 8.
+
+
+## **Revolve Brush**
+
+**Permission:** `worldedit.brush.revolve`
+
+**`/brush revolve <amount> [start] [end] [heightDiff]`**
+
+Uses cuboid selection.
+
+Start and end = angle of start and end in degrees.
+
+HeightDiff = Height difference between start and end.
+
+**Flags:**
+
+ **-p flag** makes the rotations regular polygon shapes
+
+
+## **Boulder Brush**
+
+**Permission:** `worldedit.brush.boulder`
+
+**`/brush boulder <block> [size] [amount] [height] [width]`**
+
+Block = Worldedit Pattern
+
+Size = diameter of the rock
+Amount = smoothness from 0 to 5 (0 is low poly)
+Height = height of the rock
+Width = width of the rock
+
+**Flags:**
+
+ **-h flag** makes the rocks hollow
+
+ **-f flag** makes the rocks "fall" to the ground
+
+ **-a flag** makes the rocks angled based on your orientation
+
+
