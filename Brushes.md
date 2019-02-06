@@ -1,8 +1,8 @@
-> **[Crop brush](https://github.com/Brennian/Arceon/wiki/Brushes)**
+> **[Crop brush](https://github.com/Brennian/Arceon/wiki/Brushes#crop-brush)**
 
-> **[Revolve brush](https://github.com/Brennian/Arceon/wiki/Brushes)**
+> **[Revolve brush](https://github.com/Brennian/Arceon/wiki/Brushes#revolve-brush)**
 
-> **[Boulder brush](https://github.com/Brennian/Arceon/wiki/Brushes)**
+> **[Boulder brush](https://github.com/Brennian/Arceon/wiki/Brushes#boulder-brush)**
 
 ***
 ***
