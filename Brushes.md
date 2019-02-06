@@ -9,8 +9,6 @@
 > **[Boulder brush](https://github.com/Brennian/Arceon/wiki/Brushes#boulder-brush)**
 
 ***
-***
-
 
 ## **Crop Brush**
 
