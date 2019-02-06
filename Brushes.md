@@ -14,6 +14,7 @@
 
 Min and max data values between 0 and 8.
 
+***
 
 ## **Revolve Brush**
 
@@ -31,6 +32,7 @@ HeightDiff = Height difference between start and end.
 
  **-p flag** makes the rotations regular polygon shapes
 
+***
 
 ## **Boulder Brush**
 
