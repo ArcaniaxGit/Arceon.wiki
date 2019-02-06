@@ -19,14 +19,14 @@
 
 > **[Loft tool](https://github.com/Brennian/Arceon/wiki/Loft-Tool)**    - **NEW** 
 
-> **[Asset Placer](https://github.com/Brennian/Arceon/wiki/Loft-Tool)**
+> **[Asset Placer](https://github.com/Brennian/Arceon/wiki/Asset-Placer)**
 
-> **[Terragen](https://github.com/Brennian/Arceon/wiki/Loft-Tool)**
+> **[Terragen](https://github.com/Brennian/Arceon/wiki/Terragen)**
 
-> **[Revolve tool](https://github.com/Brennian/Arceon/wiki/Loft-Tool)**
+> **[Revolve tool](https://github.com/Brennian/Arceon/wiki/Revolve-Tool)**
 
-> **[Type Replace](https://github.com/Brennian/Arceon/wiki/Loft-Tool)**
+> **[Type Replace](https://github.com/Brennian/Arceon/wiki/Type-Replace)**
 
-> **[River tool](https://github.com/Brennian/Arceon/wiki/Loft-Tool)**
+> **[River tool](https://github.com/Brennian/Arceon/wiki/River-Tool)**
 
-> **[Text tool](https://github.com/Brennian/Arceon/wiki/Loft-Tool)**
+> **[Text tool](https://github.com/Brennian/Arceon/wiki/Text-Tool)**
