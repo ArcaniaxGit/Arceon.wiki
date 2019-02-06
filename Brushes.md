@@ -1,4 +1,4 @@
-[https://github.com/Brennian/Arceon/wiki/Brushes](< back)
+[< back](https://github.com/Brennian/Arceon/wiki/Brushes)
 
 > **[Crop brush](https://github.com/Brennian/Arceon/wiki/Brushes#crop-brush)**
 
