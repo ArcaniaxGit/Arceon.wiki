@@ -10,20 +10,20 @@
 **Permission:** `worldedit.loft`
 
 
-`//loft clear | c` - clears loft selection.
+**`//loft clear | c`** - clears loft selection.
 
-`//loft remove | r` - removes last point of loft selection.
+**`//loft remove | r`** - removes last point of loft selection.
 
-* -c flag makes it remove the closest point instead.
+* **-c flag** makes it remove the closest point instead.
  
-`//loft frame | f` - creates a new frame in your loft selection. 
+**`//loft frame | f`** - creates a new frame in your loft selection. 
 
-`//loft point | p` - adds a point to your last frame. 
+**`//loft point | p`** - adds a point to your last frame. 
 
- `//loft set | s <pattern> [count]` - fills in the selection.
+**`//loft set | s <pattern> [count]`** - fills in the selection.
 
-*  -p flag makes it a low poly loft.
-*  -o flag makes it only draw the outline unless [count] is specified. 
+*  **-p flag** makes it a low poly loft.
+*  **-o flag** makes it only draw the outline unless [count] is specified. 
 
 
 ***
