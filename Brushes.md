@@ -1,4 +1,6 @@
-**[<- home](https://github.com/Brennian/Arceon/wiki)**
+**[< home](https://github.com/Brennian/Arceon/wiki)**
+
+***
 
 > **[Crop brush](https://github.com/Brennian/Arceon/wiki/Brushes#crop-brush)**
 
