@@ -20,6 +20,8 @@
 
 Min and max data values between 0 and 8.
 
+![](https://i.imgur.com/H6KioDR.png)
+
 ***
 
 ## **Revolve Brush**
