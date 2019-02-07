@@ -20,7 +20,7 @@
 
 ***
 
-# Tool used: ![](https://i.imgur.com/vsF4WtS.png)
+## Tool used: ![](https://i.imgur.com/SiAPP7V.png)
 
  > **Left click** = Create new frame.
 
