@@ -6,7 +6,7 @@
 
 **Permission:** `worldedit.wiki`
 
-**`//wiki`**  - sends you links to all the wikis.
+**`//wiki`**  - sends you a link to this wiki.
 
 ***
 
