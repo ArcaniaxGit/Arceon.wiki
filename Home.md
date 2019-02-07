@@ -1,8 +1,5 @@
-***
 
 > **[Arceon Download ](https://www.patreon.com/arcaniax)** 
-
-***
 
 ## **Wiki Command**
 
@@ -17,8 +14,6 @@
 > **[Masks](https://github.com/Brennian/Arceon/wiki/Masks)**
 
 > **[Patterns](https://github.com/Brennian/Arceon/wiki/Patterns)**
-
-***
 
 ## **Tools**
 
