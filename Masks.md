@@ -13,3 +13,5 @@
 **Example:** `#ygradient[10][20]`
 
 Min and max values are the Y coordinate.
+
+![](https://i.imgur.com/g8HGi9O.png)
