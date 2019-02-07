@@ -1,4 +1,4 @@
-# Loft tool ![](https://i.imgur.com/vsF4WtS.png)
+# ![](https://i.imgur.com/vsF4WtS.png)
 
  > **Left click** = create new frame.
 
