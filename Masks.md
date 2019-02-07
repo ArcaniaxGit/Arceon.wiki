@@ -2,7 +2,7 @@
 
 # **Overview**
 
-> **[YGradient mask](https://github.com/Brennian/Arceon/wiki/Brushes#ygradient-mask)**
+> **[YGradient mask](https://github.com/Brennian/Arceon/wiki/Masks#ygradient-mask)**
 
 ***
 
