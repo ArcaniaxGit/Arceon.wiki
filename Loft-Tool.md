@@ -1,3 +1,5 @@
+**[🡄 back](https://github.com/Brennian/Arceon/wiki)**
+
 **Permission:** `worldedit.loft`
 
 
@@ -20,14 +22,14 @@
 
 # Tool used: ![](https://i.imgur.com/vsF4WtS.png)
 
- > **Left click** = create new frame.
+ > **Left click** = Create new frame.
 
- > **Right click** = add point to frame.
+ > **Right click** = Add point to frame.
 
 ***
 
 
-### **Youtube tutorial:**
+### **Youtube Tutorial:**
 [![youtube tutorial by MegRae](https://i.imgur.com/AQlFGwR.png)](https://www.youtube.com/watch?v=dCHRGray_UA)
 
 ### **Particle Preview:**
