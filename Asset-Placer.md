@@ -4,11 +4,11 @@
 
 **Alias:** **`//ap`**
 
-** `//assetplacer save <name>`** 
+**`//assetplacer save <name>`** 
 
-** `//assetplacer load [name]`** 
+**`//assetplacer load [name]`** 
 
-** `//assetplacer remove [name]`** 
+**`//assetplacer remove [name]`** 
 
 allows you to easily place down assets in any direction.
 
