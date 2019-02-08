@@ -18,13 +18,6 @@
 *  **-p flag** makes it a low poly loft.
 *  **-o flag** makes it only draw the outline unless [count] is specified. 
 
-***
-
-## Tool used: ![](https://i.imgur.com/SiAPP7V.png)
-
- > **Left click** = Create new frame.
-
- > **Right click** = Add point to frame.
 
 ***
 
