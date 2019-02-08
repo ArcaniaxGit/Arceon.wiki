@@ -10,7 +10,7 @@
 
 **`//assetplacer remove [name]`** 
 
-allows you to easily place down assets in any direction.
+Allows you to easily place down assets in any direction.
 
 ***
 
