@@ -1,0 +1,55 @@
+
+**[🡄 back](https://github.com/Brennian/Arceon/wiki)**
+
+**Permission:** `worldedit.terragen`
+
+**`//terragen [noiseType] [height] [zoom] [wave] [pattern]`**
+
+Uses cuboid, sphere, cylinder and poly selections.
+
+***
+
+**Noise types:**
+> **Simplex**, **Fractal**, **Billowy**, **Ridged**, **Euclidean**, **Natural** and **Poly**
+
+**Zoom =** Scaling of the terrain, higher is more stretched out.
+
+**Wave =** Adds a wavy effect to the terrain, default = 0. 
+
+***
+
+**Flags:**
+
+* **-s flag** keep the seed the same as before.
+
+* **-v flag** adds a vignette mask over the terragen which smooths out the edges.
+
+* **-e flag** layers it on top of existing terrain. 
+   
+> **Euclidean**, **Manhattan** and **Natural**
+    
+* **-r flag** randomizes the cellular noises. 
+ 
+> **Fractal**, **Billowy** and **Ridged**
+    
+* **-n flag** adds more noise.
+
+***
+
+## **Examples:**
+
+> **//terragen simplex**
+
+![](https://i.imgur.com/fxYgvCN.png)
+
+> **//terragen fractal 60 5 -v**
+
+![](https://i.imgur.com/8AefKrZ.png)
+
+> **//terragen euclidean 100**
+
+![](https://i.imgur.com/SLjAjnD.png)
+
+> **//terragen poly -v**  (Sphere selection)
+
+![](https://i.imgur.com/QknsCiS.png)
