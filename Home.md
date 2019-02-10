@@ -27,6 +27,6 @@
 
 > **[Type Replace](https://github.com/Brennian/Arceon/wiki/Type-Replace)**
 
-> **[River tool](https://github.com/Brennian/Arceon/wiki/River-Tool)**
+> **[River tool](https://github.com/Brennian/Arceon/wiki/River-Tool)**    - **Work in progress** 
 
-> **[Text tool](https://github.com/Brennian/Arceon/wiki/Text-Tool)**
+> **[Text tool](https://github.com/Brennian/Arceon/wiki/Text-Tool)**    - **Work in progress**
