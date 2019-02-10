@@ -29,4 +29,4 @@
 
 > **[River tool](https://github.com/Brennian/Arceon/wiki/River-Tool)**
 
-> **[Text tool](https://github.com/Brennian/Arceon/wiki/Text-Tool)**    - **Work in progress**
+> **[Text tool](https://github.com/Brennian/Arceon/wiki/Text-Tool)**
