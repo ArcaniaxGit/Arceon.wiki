@@ -4,7 +4,7 @@
 
 **`//font [font] `**
 
-If you want to use foreign characters for the text use the font `**unicode**`.
+If you want to use foreign characters for the text use the font **`unicode`**.
 
 **`//text <block> <size> <text>`**
 
