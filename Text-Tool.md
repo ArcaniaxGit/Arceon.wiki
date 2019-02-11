@@ -26,6 +26,6 @@ Use any slab pattern for the system to use slabs for more detailing.
 ![](https://i.imgur.com/D0vZKH0.png)
 
 > **//font unicode** ->
-> **//text 155 20 クールな道具！**
+> **//text 44:7 20 クールな道具！**
 
 ![](https://i.imgur.com/GwIHSPY.png)
