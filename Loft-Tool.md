@@ -18,7 +18,7 @@
 
 *  **-p flag** makes it a low poly loft.
 *  **-o flag** makes it only draw the outline unless [count] is specified. 
-> **NEW**
+> **NEW FLAGS**
 *  **-c flag** makes it connect the start and end smoothly together.
 *  **-d flag** makes it stack down to the floor.  
 
