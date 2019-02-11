@@ -2,7 +2,7 @@
 
 # **Overview**
 
-> **[Vine brush](https://github.com/Brennian/Arceon/wiki/Brushes#vine-brush)**
+> **[Vine brush](https://github.com/Brennian/Arceon/wiki/Brushes#vine-brush)** - **NEW**
 
 > **[Crop brush](https://github.com/Brennian/Arceon/wiki/Brushes#crop-brush)**
 
