@@ -18,6 +18,9 @@
 
 *  **-p flag** makes it a low poly loft.
 *  **-o flag** makes it only draw the outline unless [count] is specified. 
+> **NEW**
+*  **-c flag** makes it connect the start and end smoothly together.
+*  **-d flag** makes it stack down to the floor.  
 
 ***
 
@@ -28,7 +31,6 @@
  > **Right click** = Add point to frame.
 
 ***
-
 
 ### **Youtube Tutorial:**
 [![youtube tutorial by MegRae](https://i.imgur.com/AQlFGwR.png)](https://www.youtube.com/watch?v=dCHRGray_UA)
