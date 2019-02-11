@@ -8,7 +8,7 @@ If you want to use foreign characters for the text use the font **`unicode`**.
 
 **`//text <block> <size> <text>`**
 
-Use 155 or quartzblock for the system to use slabs for more detailing .
+Use any slab pattern for the system to use slabs for more detailing.
 
 **Flags:**
 
