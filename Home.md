@@ -9,11 +9,11 @@
 
 ***
 
-> **[Brushes](https://github.com/Brennian/Arceon/wiki/Brushes)** - **NEW VINE BRUSH** 
+> **[Brushes](https://github.com/Brennian/Arceon/wiki/Brushes)** - **NEW** 
 
-> **[Masks](https://github.com/Brennian/Arceon/wiki/Masks)** - **NEW MASKS** 
+> **[Masks](https://github.com/Brennian/Arceon/wiki/Masks)** - **NEW** 
 
-> **[Patterns](https://github.com/Brennian/Arceon/wiki/Patterns)** - **NEW PATTERNS** 
+> **[Patterns](https://github.com/Brennian/Arceon/wiki/Patterns)** - **NEW** 
 
 ## **Tools**
 
