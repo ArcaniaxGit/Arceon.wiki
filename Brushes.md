@@ -2,11 +2,27 @@
 
 # **Overview**
 
+> **[Vine brush](https://github.com/Brennian/Arceon/wiki/Brushes#vine-brush)**
+
 > **[Crop brush](https://github.com/Brennian/Arceon/wiki/Brushes#crop-brush)**
 
 > **[Revolve brush](https://github.com/Brennian/Arceon/wiki/Brushes#revolve-brush)**
 
 > **[Boulder brush](https://github.com/Brennian/Arceon/wiki/Brushes#boulder-brush)**
+
+***
+
+## **Vine Brush**
+
+**Permission:** `worldedit.brush.vine`
+
+**`/brush vine <block> [size] [chance] [min][,[max]]`**
+
+**Chance =** place chance in percentage.
+
+**Min and Max =** vine lenght.
+
+![](https://i.imgur.com/xauPaMp.png)
 
 ***
 
