@@ -22,7 +22,7 @@
 
 ## **Fractal Mask**
 
-**`#ygradient [zoom=1] [coverage=50%]`**
+**`#fractal [zoom=1] [coverage=50%]`**
 
 **Example:** `#fractal[2][40]` or `#frac[2][40]`
 
