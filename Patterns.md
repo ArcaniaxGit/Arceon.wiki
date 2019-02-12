@@ -20,7 +20,7 @@
 
 ## **Fractal Pattern**
 
-**`#ygradient [zoom=1] [coverage=50%]`**
+**`#fractal [zoom=1] [coverage=50%]`**
 
 **Example:** `//replace #fractal[2][40] wool:14`
 
