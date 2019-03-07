@@ -20,7 +20,7 @@
 
 **Chance =** place chance in percentage.
 
-**Min and Max =** vine lenght.
+**Min and Max =** vine length.
 
 ![](https://i.imgur.com/xauPaMp.png)
 
