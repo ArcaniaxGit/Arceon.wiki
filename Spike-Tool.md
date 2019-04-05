@@ -8,7 +8,7 @@ If 3 sizes are used `size2` will be the middle size.
 
 Uses convex selection.
 
-**Sizes =** Size of the spike.
+**Sizes =** Size of the spike in the order of the selection.
 
 **Flags:**
 
