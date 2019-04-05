@@ -9,7 +9,7 @@
 
 ***
 
-> **[Brushes](https://github.com/Brennian/Arceon/wiki/Brushes)** - **NEW BRUSH** 
+> **[Brushes](https://github.com/Brennian/Arceon/wiki/Brushes)** - **NEW** 
 
 > **[Masks](https://github.com/Brennian/Arceon/wiki/Masks)** 
 
