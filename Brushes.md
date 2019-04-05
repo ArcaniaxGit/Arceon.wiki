@@ -2,13 +2,37 @@
 
 # **Overview**
 
-> **[Vine brush](https://github.com/Brennian/Arceon/wiki/Brushes#vine-brush)** - **NEW**
+> **[Spike brush](https://github.com/Brennian/Arceon/wiki/Brushes#spike-brush)** - **NEW**
+
+> **[Vine brush](https://github.com/Brennian/Arceon/wiki/Brushes#vine-brush)**
 
 > **[Crop brush](https://github.com/Brennian/Arceon/wiki/Brushes#crop-brush)**
 
 > **[Revolve brush](https://github.com/Brennian/Arceon/wiki/Brushes#revolve-brush)**
 
 > **[Boulder brush](https://github.com/Brennian/Arceon/wiki/Brushes#boulder-brush)**
+
+
+
+***
+
+## **Spike Brush**
+
+**Permission:** `worldedit.brush.spike`
+
+**`/brush spike <block> <length> <start> <end>`**
+
+Uses convex selection.
+
+Start and end = sphere size of start and end.
+
+Length = Lenght of the spike.
+
+**Flags:**
+
+ **-n flag** adds noise to the spike shape.
+
+![](https://i.imgur.com/pqDwXI8.png)
 
 ***
 
