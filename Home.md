@@ -9,15 +9,19 @@
 
 ***
 
-> **[Brushes](https://github.com/Brennian/Arceon/wiki/Brushes)** - **NEW** 
+> **[Brushes](https://github.com/Brennian/Arceon/wiki/Brushes)** - **NEW BRUSH** 
 
-> **[Masks](https://github.com/Brennian/Arceon/wiki/Masks)** - **NEW** 
+> **[Masks](https://github.com/Brennian/Arceon/wiki/Masks)** 
 
-> **[Patterns](https://github.com/Brennian/Arceon/wiki/Patterns)** - **NEW** 
+> **[Patterns](https://github.com/Brennian/Arceon/wiki/Patterns)** 
 
 ## **Tools**
 
-> **[Loft tool](https://github.com/Brennian/Arceon/wiki/Loft-Tool)** - **UPDATED** 
+> **[Spike tool](https://github.com/Brennian/Arceon/wiki/Spike-Tool)** - **NEW** 
+
+> **[Road tool](https://github.com/Brennian/Arceon/wiki/Road-Tool)** - **NEW** 
+
+> **[Loft tool](https://github.com/Brennian/Arceon/wiki/Loft-Tool)** 
 
 > **[Asset Placer](https://github.com/Brennian/Arceon/wiki/Asset-Placer)**
 
@@ -29,4 +33,4 @@
 
 > **[River tool](https://github.com/Brennian/Arceon/wiki/River-Tool)**
 
-> **[Text tool](https://github.com/Brennian/Arceon/wiki/Text-Tool)** - **UPDATED** 
+> **[Text tool](https://github.com/Brennian/Arceon/wiki/Text-Tool)** 
