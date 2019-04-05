@@ -16,6 +16,14 @@ Uses convex selection.
 
 ## **Examples:**
 
-> **//river water 5 10**
+> **//spike wool:14 1 20**
 
-![](https://i.imgur.com/q19wxdl.png)
+![](https://i.imgur.com/iUsWzKg.png)
+
+> **//spike wool:14 1 20 -n**
+
+![](https://i.imgur.com/6BFb7oH.png)
+
+> **//spike wool:14 10 30 10**
+
+![](https://i.imgur.com/5W5yT2R.png)
