@@ -4,6 +4,8 @@
 
 **`//spike <block> <size1> <size2> [size3]`**
 
+If 3 sizes are used `size2` will be the middle size.
+
 Uses convex selection.
 
 **Sizes =** Size of the spike.
