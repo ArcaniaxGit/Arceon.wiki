@@ -2,7 +2,7 @@
 
 **Permission:** `worldedit.spike`
 
-**`//river <block> <size1> <size2> [size3]`**
+**`//spike <block> <size1> <size2> [size3]`**
 
 Uses convex selection.
 
