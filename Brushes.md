@@ -26,7 +26,7 @@ Uses convex selection.
 
 Start and end = sphere size of start and end.
 
-Length = Lenght of the spike.
+Length = Length of the spike.
 
 **Flags:**
 
