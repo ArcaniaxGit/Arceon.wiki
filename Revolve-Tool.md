@@ -1,7 +1,7 @@
 
 **[🡄 back](https://github.com/Brennian/Arceon/wiki)**
 
-**Permission:** `worldedit.brush.revolve`
+**Permission:** `worldedit.revolve`
 
 **`//revolve <amount> [start] [end] [heightDiff]`**
 
