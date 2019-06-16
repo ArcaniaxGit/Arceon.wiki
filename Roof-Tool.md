@@ -8,9 +8,9 @@ Uses convex and cuboid selections.
 
 Use any slab pattern for the system to use slabs for more detailing.
 
-**Width **= Width of the roof.
+**Width =** Width of the roof.
 
-**Height **= Height of the roof.
+**Height =** Height of the roof.
 
 **Flags:**
 
