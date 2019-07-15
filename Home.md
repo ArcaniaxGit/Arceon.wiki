@@ -35,6 +35,6 @@
 
 > **[Text tool](https://github.com/Brennian/Arceon/wiki/Text-Tool)** 
 
-> **[Asset Placer](https://github.com/Brennian/Arceon/wiki/Asset-Placer)** - **1.12 ONLY** 
+> **[Type Replace](https://github.com/Brennian/Arceon/wiki/Type-Replace)** 
 
-> **[Type Replace](https://github.com/Brennian/Arceon/wiki/Type-Replace)** - **1.12 ONLY** 
+> **[Asset Placer](https://github.com/Brennian/Arceon/wiki/Asset-Placer)** - **1.12 ONLY** 
