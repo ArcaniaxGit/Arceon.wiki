@@ -14,15 +14,15 @@
 
 > **[Brushes](https://github.com/Brennian/Arceon/wiki/Brushes)** 
 
-> **[Masks](https://github.com/Brennian/Arceon/wiki/Masks)** 
+> **[Masks](https://github.com/Brennian/Arceon/wiki/Masks)** - **NEW MASKS** 
 
-> **[Patterns](https://github.com/Brennian/Arceon/wiki/Patterns)** 
+> **[Patterns](https://github.com/Brennian/Arceon/wiki/Patterns)** - **NEW PATTERNS** 
 
 ## **Tools**
 
-> **[Experimental tools](https://github.com/Brennian/Arceon/wiki/Experimental-tools)** - **NEW** - **1.12 ONLY**
+> **[Experimental tools](https://github.com/Brennian/Arceon/wiki/Experimental-tools)** - **1.12 ONLY**
 
-> **[Roof tool](https://github.com/Brennian/Arceon/wiki/Roof-Tool)** - **NEW** 
+> **[Roof tool](https://github.com/Brennian/Arceon/wiki/Roof-Tool)**
 
 > **[Spike tool](https://github.com/Brennian/Arceon/wiki/Spike-Tool)**
 
