@@ -1,8 +1,8 @@
 ## **Downloads:**
 
-> **[Arceon 0.2.3 [1.8-1.12]](https://www.patreon.com/arcaniax)** - **Recommended**
+> **[Arceon v0.2.3 ](https://www.patreon.com/arcaniax)** - [1.8-1.12] **Recommended**
 
-> **[Arceon 0.2.2 [1.13+]](https://www.patreon.com/arcaniax)** 
+> **[Arceon v0.2.2 ](https://www.patreon.com/arcaniax)**  - [1.13+]
 
 ## **Wiki Command**
 
