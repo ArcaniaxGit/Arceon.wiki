@@ -2,7 +2,7 @@
 
 # **Overview**
 
-> **[Spike brush](https://github.com/Brennian/Arceon/wiki/Brushes#spike-brush)** - **NEW**
+> **[Spike brush](https://github.com/Brennian/Arceon/wiki/Brushes#spike-brush)**
 
 > **[Vine brush](https://github.com/Brennian/Arceon/wiki/Brushes#vine-brush)**
 
