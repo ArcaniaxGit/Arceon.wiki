@@ -1,10 +1,10 @@
 ## **Downloads**
 
-> **[Arceon v0.2.3 ](https://www.patreon.com/posts/29157814)** - [1.8-1.12] 🠜 **Recommended**
+> [Arceon v0.2.3 ](https://www.patreon.com/posts/29157814) - [1.8-1.12] 🠜 **Recommended**
 
-> **[Arceon v0.2.2 ](https://www.patreon.com/posts/arceon-1-13-july-28351151)**  - [1.13+]
+> [Arceon v0.2.2 ](https://www.patreon.com/posts/arceon-1-13-july-28351151)  - [1.13+]
 
-> **[Arceon **Demo** v0.1.0 ](https://www.patreon.com/posts/arceon-version-1-24083138)** - [1.8-1.12]
+> [Arceon Demo v0.1.0 ](https://www.patreon.com/posts/arceon-version-1-24083138) - [1.8-1.12]
 
 ## **Wiki Command**
 
