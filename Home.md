@@ -4,7 +4,7 @@
 
 > [Arceon **v0.2.2** ](https://www.patreon.com/posts/arceon-1-13-july-28351151)  - [1.13+]
 
-> [**Boulder Brush** ](https://www.patreon.com/posts/arceon-version-1-24083138) - [1.8-1.12] 🠜 **Free**
+> [Boulder Brush ](https://www.patreon.com/posts/arceon-version-1-24083138) - [1.8-1.12] 🠜 **Free**
 
 ## **Wiki Command**
 
