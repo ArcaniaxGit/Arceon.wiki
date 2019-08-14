@@ -6,7 +6,7 @@
 
 ***
 
-> **[Arceon v0.1.0 ](https://www.patreon.com/posts/arceon-version-1-24083138)** - [1.8-1.12] - **FREE DEMO**
+> **[Arceon Demo v0.1.0 ](https://www.patreon.com/posts/arceon-version-1-24083138)** - [1.8-1.12]
 
 ## **Wiki Command**
 
