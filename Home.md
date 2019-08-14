@@ -20,8 +20,6 @@
 
 ## **Tools**
 
-> **[Experimental tools](https://github.com/Brennian/Arceon/wiki/Experimental-tools)** - **1.12 ONLY**
-
 > **[Roof tool](https://github.com/Brennian/Arceon/wiki/Roof-Tool)**
 
 > **[Spike tool](https://github.com/Brennian/Arceon/wiki/Spike-Tool)**
@@ -41,3 +39,5 @@
 > **[Type Replace](https://github.com/Brennian/Arceon/wiki/Type-Replace)** 
 
 > **[Asset Placer](https://github.com/Brennian/Arceon/wiki/Asset-Placer)** - **1.12 ONLY** 
+
+> **[Experimental tools](https://github.com/Brennian/Arceon/wiki/Experimental-tools)** - **1.12 ONLY**
