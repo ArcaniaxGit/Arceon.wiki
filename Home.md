@@ -1,6 +1,6 @@
 ## **Downloads:**
 
-> **[Arceon v0.2.3 ](https://www.patreon.com/arcaniax)** - [1.8-1.12] **<- Recommended**
+> **[Arceon v0.2.3 ](https://www.patreon.com/arcaniax)** - [1.8-1.12] **< Recommended**
 
 > **[Arceon v0.2.2 ](https://www.patreon.com/arcaniax)**  - [1.13+]
 
