@@ -2,17 +2,65 @@
 
 # **Overview**
 
-> **[Voronoi mask](https://github.com/Brennian/Arceon/wiki/Masks#voronoi-mask)** - **NEW**
+> **[Type mask](https://github.com/Brennian/Arceon/wiki/Masks#type-mask)** - **NEW**
 
-> **[Fractal mask](https://github.com/Brennian/Arceon/wiki/Masks#fractal-mask)** - **NEW**
+> **[Ambient mask](https://github.com/Brennian/Arceon/wiki/Masks#ambient-mask)** - **NEW**
+
+> **[Crack mask](https://github.com/Brennian/Arceon/wiki/Masks#crack-mask)** - **NEW**
+
+> **[Cell mask](https://github.com/Brennian/Arceon/wiki/Masks#cell-mask)** - **NEW**
+
+> **[Voronoi mask](https://github.com/Brennian/Arceon/wiki/Masks#voronoi-mask)**
+
+> **[Fractal mask](https://github.com/Brennian/Arceon/wiki/Masks#fractal-mask)**
 
 > **[YGradient mask](https://github.com/Brennian/Arceon/wiki/Masks#ygradient-mask)**
 
 ***
 
+## **Type Mask**
+
+**`#type [block type]`**
+
+**Example:** `#type[oak]` or `#tr[oak]`
+
+![](https://i.imgur.com/uVmethL.png)
+
+***
+
+## **Ambient Mask**
+
+**`#ambient [min=2]`**
+
+**Example:** `#ambient`
+
+![](https://i.imgur.com/uVmethL.png)
+
+***
+
+## **Crack Mask**
+
+**`#crack [zoom=1] [coverage=50%] [jitter=70%]`**
+
+**Example:** `#crack[2]` or `#crack[2]`
+
+![](https://i.imgur.com/uVmethL.png)
+
+***
+
+## **Cell Mask**
+
+**`#cell [zoom=1] [coverage=50%] [jitter=70%]`**
+
+**Example:** `#cell[2]`
+
+![](https://i.imgur.com/uVmethL.png)
+
+***
+
 ## **Voronoi Mask**
 
-**`#voronoi [zoom=1]`**
+**`#voronoi [zoom=1] [jitter=50%]`**
 
 **Example:** `#voronoi[2]` or `#vor[2]`
 
