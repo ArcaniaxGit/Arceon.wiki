@@ -44,7 +44,7 @@
 
 **Example:** `#crack[2]` or `#crack[2]`
 
-![](https://i.imgur.com/1U6bjYB.png)
+![](https://i.imgur.com/tMo1n2B.png)
 
 ***
 
@@ -54,7 +54,7 @@
 
 **Example:** `#cell[2]`
 
-![](https://i.imgur.com/tG0J6x3.png)
+![](https://i.imgur.com/zKLtSs8.png)
 
 ***
 
