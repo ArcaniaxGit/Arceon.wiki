@@ -34,7 +34,7 @@
 
 **Example:** `#ambient`
 
-![](https://i.imgur.com/uVmethL.png)
+![](https://i.imgur.com/gIufbF4.png)
 
 ***
 
