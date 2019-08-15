@@ -24,7 +24,7 @@
 
 **Example:** `#type[oak]` or `#tr[oak]`
 
-![](https://i.imgur.com/uVmethL.png)
+![](https://i.imgur.com/hd5fi6H.png)
 
 ***
 
