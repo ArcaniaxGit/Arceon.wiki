@@ -2,13 +2,13 @@
 
 # **Overview**
 
-> **[Type pattern](https://github.com/Brennian/Arceon/wiki/Masks#type-pattern)** - **NEW**
+> **[Type pattern](https://github.com/Brennian/Arceon/wiki/Patterns#type-pattern)** - **NEW**
 
-> **[Voronoi pattern](https://github.com/Brennian/Arceon/wiki/Masks#voronoi-pattern)** - **NEW**
+> **[Voronoi pattern](https://github.com/Brennian/Arceon/wiki/Patterns#voronoi-pattern)** - **NEW**
 
-> **[Fractal pattern](https://github.com/Brennian/Arceon/wiki/Masks#fractal-pattern)** - **NEW**
+> **[Fractal pattern](https://github.com/Brennian/Arceon/wiki/Patterns#fractal-pattern)** - **NEW**
 
-> **[Cell pattern](https://github.com/Brennian/Arceon/wiki/Masks#cell-pattern)** - **NEW**
+> **[Cell pattern](https://github.com/Brennian/Arceon/wiki/Patterns#cell-pattern)** - **NEW**
 
 ***
 
