@@ -1,6 +1,6 @@
 ## **Downloads**
 
-> [Arceon **v0.2.3** ](https://www.patreon.com/posts/29157814) - [1.8-1.12] 🠜 **Recommended**
+> [Arceon **v0.2.4** ](https://www.patreon.com/posts/arceon-v0-2-4-1-30476685) - [1.8-1.12] 🠜 **Recommended**
 
 > [Arceon **v0.2.3** ](https://www.patreon.com/posts/29737165)  - [1.13+]
 
@@ -10,9 +10,13 @@
 
 **`//wiki`**  - sends you a link to this wiki.
 
+## **Suggest Command** - **NEW** 
+
+**`//suggest`**  - sends you a link to [the suggestions website](https://feedbacky.net/p/arceon).
+
 ***
 
-> **[Brushes](https://github.com/Brennian/Arceon/wiki/Brushes)** 
+> **[Brushes](https://github.com/Brennian/Arceon/wiki/Brushes)** - **NEW** 
 
 > **[Masks](https://github.com/Brennian/Arceon/wiki/Masks)** - **NEW** 
 
