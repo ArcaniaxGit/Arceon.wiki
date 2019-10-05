@@ -4,15 +4,13 @@
 
 > [Arceon **v0.2.3** ](https://www.patreon.com/posts/29737165)  - [1.13+]
 
-## **Wiki Command**
+## **General Commands**
 
 **Permission:** `worldedit.wiki`
 
 **`//wiki`**  - sends you a link to this wiki.
 
-## **Suggest Command** - **NEW** 
-
-**`//suggest`**  - sends you a link to [the suggestions website](https://feedbacky.net/p/arceon).
+**`//suggest`**  - sends you a link to [the suggestions website](https://feedbacky.net/p/arceon). - **NEW** 
 
 ***
 
