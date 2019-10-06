@@ -2,13 +2,25 @@
 
 # **Overview**
 
-> **[Type pattern](https://github.com/Brennian/Arceon/wiki/Patterns#type-pattern)** - **NEW**
+> **[Doubleplant pattern](https://github.com/Brennian/Arceon/wiki/Patterns#doubleplant-pattern)** - **NEW**
 
-> **[Voronoi pattern](https://github.com/Brennian/Arceon/wiki/Patterns#voronoi-pattern)** - **NEW**
+> **[Type pattern](https://github.com/Brennian/Arceon/wiki/Patterns#type-pattern)**
 
-> **[Fractal pattern](https://github.com/Brennian/Arceon/wiki/Patterns#fractal-pattern)** - **NEW**
+> **[Voronoi pattern](https://github.com/Brennian/Arceon/wiki/Patterns#voronoi-pattern)**
 
-> **[Cell pattern](https://github.com/Brennian/Arceon/wiki/Patterns#cell-pattern)** - **NEW**
+> **[Fractal pattern](https://github.com/Brennian/Arceon/wiki/Patterns#fractal-pattern)**
+
+> **[Cell pattern](https://github.com/Brennian/Arceon/wiki/Patterns#cell-pattern)**
+
+***
+
+## **Doubleplant Pattern**
+
+**`#dp [data]`**
+
+**Example:** `//set #dp[0],#dp[1],#dp[2],#dp[3],#dp[4],#dp[5]`
+
+![](https://i.imgur.com/2N51uCK.png)
 
 ***
 
