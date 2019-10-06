@@ -4,7 +4,7 @@
 
 **`//smear [amount]`**
 
-Works with //gsmask so you can mask which blocks you want to smear.
+Works with `//gsmask` so you can mask which blocks you want to smear.
 
 Drags along a shape in a certain direction.
 
