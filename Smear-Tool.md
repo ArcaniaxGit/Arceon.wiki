@@ -8,7 +8,7 @@ Works with //gsmask so you can mask which blocks you want to smear.
 
 Drags along a shape in a certain direction.
 
-**amount =** Amount of blocks stacked.
+**amount =** Distance of blocks dragged.
 
 **Flags:**
 
