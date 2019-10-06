@@ -2,19 +2,51 @@
 
 # **Overview**
 
-> **[Type mask](https://github.com/Brennian/Arceon/wiki/Masks#type-mask)** - **NEW**
+> **[Above mask](https://github.com/Brennian/Arceon/wiki/Masks#above-mask)** - **NEW**
 
-> **[Ambient mask](https://github.com/Brennian/Arceon/wiki/Masks#ambient-mask)** - **NEW**
+> **[Below mask](https://github.com/Brennian/Arceon/wiki/Masks#below-mask)** - **NEW**
 
-> **[Crack mask](https://github.com/Brennian/Arceon/wiki/Masks#crack-mask)** - **NEW**
+> **[Y mask](https://github.com/Brennian/Arceon/wiki/Masks#y-mask)** - **NEW**
 
-> **[Cell mask](https://github.com/Brennian/Arceon/wiki/Masks#cell-mask)** - **NEW**
+> **[Type mask](https://github.com/Brennian/Arceon/wiki/Masks#type-mask)**
+
+> **[Ambient mask](https://github.com/Brennian/Arceon/wiki/Masks#ambient-mask)**
+
+> **[Crack mask](https://github.com/Brennian/Arceon/wiki/Masks#crack-mask)**
+
+> **[Cell mask](https://github.com/Brennian/Arceon/wiki/Masks#cell-mask)**
 
 > **[Voronoi mask](https://github.com/Brennian/Arceon/wiki/Masks#voronoi-mask)**
 
 > **[Fractal mask](https://github.com/Brennian/Arceon/wiki/Masks#fractal-mask)**
 
 > **[YGradient mask](https://github.com/Brennian/Arceon/wiki/Masks#ygradient-mask)**
+
+## **Above Mask**
+
+**`#above [mask] [distance]`**
+
+**Example:** `//replace #above[wool][15] stone`
+
+![](https://i.imgur.com/yjbXMxT.png)
+
+***
+
+## **Below Mask**
+
+**`#below [mask] [distance]`**
+
+**Example:** `//replace #below[wool][5] stone`
+
+![](https://i.imgur.com/8UYIGk7.png)
+
+## **Y Mask**
+
+**`y [min] [max]`**
+
+**Example:** `//replace y[45][50] air`
+
+![](https://i.imgur.com/dTTvJIg.png)
 
 ***
 
