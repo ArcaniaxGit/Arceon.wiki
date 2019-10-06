@@ -7,6 +7,8 @@
 
 Uses cuboid, sphere, cylinder and poly selections.
 
+Use any slab or snow patterns for the system to use slabs or snow layers for more detailing.
+
 ***
 
 **Noise types:**
