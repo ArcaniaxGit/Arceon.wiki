@@ -16,13 +16,13 @@
 
 > **[Brushes](https://github.com/Brennian/Arceon/wiki/Brushes)**
 
-> **[Masks](https://github.com/Brennian/Arceon/wiki/Masks)** - **NEW** 1.12 ONLY
+> **[Masks](https://github.com/Brennian/Arceon/wiki/Masks)** - **NEW** 1.12
 
-> **[Patterns](https://github.com/Brennian/Arceon/wiki/Patterns)** - **NEW** 1.12 ONLY
+> **[Patterns](https://github.com/Brennian/Arceon/wiki/Patterns)** - **NEW** 1.12
 
 ## **Tools**
 
-> **[Smear tool](https://github.com/Brennian/Arceon/wiki/Smear-Tool)** - **NEW** 1.12 ONLY
+> **[Smear tool](https://github.com/Brennian/Arceon/wiki/Smear-Tool)** - **NEW** 1.12
 
 > **[Roof tool](https://github.com/Brennian/Arceon/wiki/Roof-Tool)**
 
