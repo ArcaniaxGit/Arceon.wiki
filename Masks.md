@@ -28,7 +28,7 @@
 
 **Example:** `//replace #above[wool][15] stone`
 
-![](https://i.imgur.com/yjbXMxT.png)
+![](https://i.imgur.com/6JHdmMA.png)
 
 ***
 
@@ -46,7 +46,7 @@
 
 **Example:** `//replace y[45][50] air`
 
-![](https://i.imgur.com/dTTvJIg.png)
+![](https://i.imgur.com/gN84O9K.png)
 
 ***
 
