@@ -18,10 +18,10 @@ Drags along a shape in a certain direction.
 
 ## **Examples:**
 
-> **//smear 5**
+> **//smear 5** - looking north-east
 
 ![](https://i.imgur.com/5LI8rTf.png)
 
-> **//smear 2**
+> **//smear 2** - looking north
 
 ![](https://i.imgur.com/shvUwUH.png)
