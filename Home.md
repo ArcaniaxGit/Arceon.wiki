@@ -32,7 +32,7 @@
 
 > **[Loft tool](https://github.com/Brennian/Arceon/wiki/Loft-Tool)** 
 
-> **[Terragen](https://github.com/Brennian/Arceon/wiki/Terragen)**
+> **[Terragen](https://github.com/Brennian/Arceon/wiki/Terragen)** - **UPDATED** 
 
 > **[Revolve tool](https://github.com/Brennian/Arceon/wiki/Revolve-Tool)**
 
