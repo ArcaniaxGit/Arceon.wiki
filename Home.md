@@ -16,13 +16,13 @@
 
 > **[Brushes](https://github.com/Brennian/Arceon/wiki/Brushes)**
 
-> **[Masks](https://github.com/Brennian/Arceon/wiki/Masks)** - **NEW** 
+> **[Masks](https://github.com/Brennian/Arceon/wiki/Masks)** - **NEW** **1.12 ONLY** 
 
-> **[Patterns](https://github.com/Brennian/Arceon/wiki/Patterns)** - **NEW** 
+> **[Patterns](https://github.com/Brennian/Arceon/wiki/Patterns)** - **NEW** **1.12 ONLY** 
 
 ## **Tools**
 
-> **[Smear tool](https://github.com/Brennian/Arceon/wiki/Smear-Tool)** - **NEW** 
+> **[Smear tool](https://github.com/Brennian/Arceon/wiki/Smear-Tool)** - **NEW** **1.12 ONLY** 
 
 > **[Roof tool](https://github.com/Brennian/Arceon/wiki/Roof-Tool)**
 
@@ -32,7 +32,7 @@
 
 > **[Loft tool](https://github.com/Brennian/Arceon/wiki/Loft-Tool)** 
 
-> **[Terragen](https://github.com/Brennian/Arceon/wiki/Terragen)** - **UPDATED** 
+> **[Terragen](https://github.com/Brennian/Arceon/wiki/Terragen)** - **UPDATED** **1.12 ONLY** 
 
 > **[Revolve tool](https://github.com/Brennian/Arceon/wiki/Revolve-Tool)**
 
