@@ -2,7 +2,7 @@
 
 # **Overview**
 
-> **[Doubleplant pattern](https://github.com/Brennian/Arceon/wiki/Patterns#doubleplant-pattern)** - **NEW**
+> **[Doubleplant pattern](https://github.com/Brennian/Arceon/wiki/Patterns#doubleplant-pattern)** - **NEW** 1.12
 
 > **[Type pattern](https://github.com/Brennian/Arceon/wiki/Patterns#type-pattern)**
 
