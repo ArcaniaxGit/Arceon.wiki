@@ -3,7 +3,7 @@
 
 **Permission:** `worldedit.terragen`
 
-**`//terragen [noiseType] [height] [zoom] [wave] [pattern]`**
+**`//terragen [noiseType] [pattern] [height] [zoom] [wave]`**
 
 Uses cuboid, sphere, cylinder and poly selections.
 
