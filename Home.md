@@ -1,8 +1,8 @@
 ## **Downloads**
 
-> [Arceon **v0.2.4** ](https://www.patreon.com/posts/arceon-v0-2-4-1-30476685) - [1.8-1.12] 🠜 **Recommended**
+> [Arceon **v0.2.4** ](https://www.patreon.com/posts/30476685) - [1.8-1.12] 🠜 **Recommended**
 
-> [Arceon **v0.2.4** ](https://www.patreon.com/posts/30728138)  - [1.13+]
+> [Arceon **v0.2.4** ](https://www.patreon.com/posts/30786385)  - [1.13+]
 
 ## **General Commands**
 
