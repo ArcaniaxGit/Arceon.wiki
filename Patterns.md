@@ -2,15 +2,21 @@
 
 # **Overview**
 
-> **[Doubleplant pattern](https://github.com/Brennian/Arceon/wiki/Patterns#doubleplant-pattern)** - **NEW** 1.12
+> **[Doubleplant pattern](https://github.com/Brennian/Arceon/wiki/Patterns#doubleplant-pattern)**
 
 > **[Type pattern](https://github.com/Brennian/Arceon/wiki/Patterns#type-pattern)**
 
-> **[Voronoi pattern](https://github.com/Brennian/Arceon/wiki/Patterns#voronoi-pattern)**
+###  Noise patterns 
 
-> **[Fractal pattern](https://github.com/Brennian/Arceon/wiki/Patterns#fractal-pattern)**
+> **[Turbulence pattern](https://github.com/Brennian/Arceon/wiki/Patterns#turbulence-pattern)** - **NEW** 1.12
 
-> **[Cell pattern](https://github.com/Brennian/Arceon/wiki/Patterns#cell-pattern)**
+> **[Electric pattern](https://github.com/Brennian/Arceon/wiki/Patterns#electric-pattern)** - **NEW** 1.12
+
+> **[Voronoi pattern](https://github.com/Brennian/Arceon/wiki/Patterns#voronoi-pattern)** - **UPDATED** 1.12
+
+> **[Fractal pattern](https://github.com/Brennian/Arceon/wiki/Patterns#fractal-pattern)** - **UPDATED** 1.12
+
+> **[Cell pattern](https://github.com/Brennian/Arceon/wiki/Patterns#cell-pattern)** - **UPDATED** 1.12
 
 ***
 
@@ -34,9 +40,29 @@
 
 ***
 
+## **Turbulence Pattern**
+
+**`#turbulence <scale> <pattern> [seed]`**
+
+**Example:** `//replace #turb[10][wool:1,wool:5,wool:8,wool:9]`
+
+![](https://i.imgur.com/x5HPGyz.png)
+
+***
+
+## **Electric Pattern**
+
+**`#electric <scale> <pattern> [seed]`**
+
+**Example:** `//replace #elec[2][wool:1,wool:5,wool:8,wool:9]`
+
+![](https://i.imgur.com/6ybz6W7.png)
+
+***
+
 ## **Voronoi Pattern**
 
-**`#voronoi [scale] [pattern] [jitter=50%]`**
+**`#voronoi  <scale> <pattern> [seed]`**
 
 **Example:** `//replace #vor[10][wool:1,wool:5]`
 
@@ -46,7 +72,7 @@
 
 ## **Fractal Pattern**
 
-**`#fractal [scale] [pattern]`**
+**`#fractal  <scale> <pattern> [seed]`**
 
 **Example:** `//replace #frac[10][wool:1,wool:5,wool:7,wool:8,wool:9]`
 
@@ -56,7 +82,7 @@
 
 ## **Cell Pattern**
 
-**`#cell [scale] [pattern] [jitter=50%]`**
+**`#cell <scale> <pattern> [jitter=50%] [seed]`**
 
 **Example:** `//replace #cell[10][wool:1,wool:2,wool:3,wool:4,wool:5,wool:6]`
 
