@@ -2,15 +2,23 @@
 
 # **Overview**
 
-> **[Above mask](https://github.com/Brennian/Arceon/wiki/Masks#above-mask)** - **NEW**
+> **[Above mask](https://github.com/Brennian/Arceon/wiki/Masks#above-mask)**
 
-> **[Below mask](https://github.com/Brennian/Arceon/wiki/Masks#below-mask)** - **NEW**
+> **[Below mask](https://github.com/Brennian/Arceon/wiki/Masks#below-mask)**
 
-> **[Y mask](https://github.com/Brennian/Arceon/wiki/Masks#y-mask)** - **NEW**
+> **[Y mask](https://github.com/Brennian/Arceon/wiki/Masks#y-mask)**
 
 > **[Type mask](https://github.com/Brennian/Arceon/wiki/Masks#type-mask)**
 
 > **[Ambient mask](https://github.com/Brennian/Arceon/wiki/Masks#ambient-mask)**
+
+> **[YGradient mask](https://github.com/Brennian/Arceon/wiki/Masks#ygradient-mask)**
+
+###  Noise masks
+
+> **[Turbulence mask](https://github.com/Brennian/Arceon/wiki/Masks#turbulence-mask)** - **NEW**
+
+> **[Electric mask](https://github.com/Brennian/Arceon/wiki/Masks#electric-mask)** - **NEW**
 
 > **[Crack mask](https://github.com/Brennian/Arceon/wiki/Masks#crack-mask)**
 
@@ -20,7 +28,7 @@
 
 > **[Fractal mask](https://github.com/Brennian/Arceon/wiki/Masks#fractal-mask)**
 
-> **[YGradient mask](https://github.com/Brennian/Arceon/wiki/Masks#ygradient-mask)**
+
 
 ## **Above Mask**
 
@@ -70,11 +78,43 @@
 
 ***
 
+## **YGradient Mask**
+
+**`#ygradient <min> <max>`**
+
+**Example:** `#ygradient[10][20]`
+
+Min and max values are the Y coordinate.
+
+![](https://i.imgur.com/g8HGi9O.png)
+
+***
+
+## **Turbulence Mask**
+
+**`#turbulence [zoom=1] [coverage=50%]`**
+
+**Example:** `#turbulence[2]` or `#turb[2]`
+
+![](https://i.imgur.com/xsmFCgq.png)
+
+***
+
+## **Electric Mask**
+
+**`#electric [zoom=1] [coverage=50%]`**
+
+**Example:** `#electric[2]` or `#elec[2]`
+
+![](https://i.imgur.com/H6YyWCd.png)
+
+***
+
 ## **Crack Mask**
 
 **`#crack [zoom=1] [coverage=50%] [jitter=70%]`**
 
-**Example:** `#crack[2]` or `#crack[2]`
+**Example:** `#crack[2]`
 
 ![](https://i.imgur.com/tMo1n2B.png)
 
@@ -108,14 +148,3 @@
 
 ![](https://i.imgur.com/VXPGhnN.png)
 
-***
-
-## **YGradient Mask**
-
-**`#ygradient <min> <max>`**
-
-**Example:** `#ygradient[10][20]`
-
-Min and max values are the Y coordinate.
-
-![](https://i.imgur.com/g8HGi9O.png)
