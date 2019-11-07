@@ -16,9 +16,9 @@
 
 ###  Noise masks
 
-> **[Turbulence mask](https://github.com/Brennian/Arceon/wiki/Masks#turbulence-mask)** - **NEW**
+> **[Turbulence mask](https://github.com/Brennian/Arceon/wiki/Masks#turbulence-mask)** - **NEW** 1.12
 
-> **[Electric mask](https://github.com/Brennian/Arceon/wiki/Masks#electric-mask)** - **NEW**
+> **[Electric mask](https://github.com/Brennian/Arceon/wiki/Masks#electric-mask)** - **NEW** 1.12
 
 > **[Crack mask](https://github.com/Brennian/Arceon/wiki/Masks#crack-mask)**
 
@@ -28,7 +28,7 @@
 
 > **[Fractal mask](https://github.com/Brennian/Arceon/wiki/Masks#fractal-mask)**
 
-
+***
 
 ## **Above Mask**
 
