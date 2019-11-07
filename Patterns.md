@@ -2,6 +2,8 @@
 
 # **Overview**
 
+> **[Blend pattern](https://github.com/Brennian/Arceon/wiki/Patterns#blend-pattern)** - **NEW** 1.12
+
 > **[Doubleplant pattern](https://github.com/Brennian/Arceon/wiki/Patterns#doubleplant-pattern)**
 
 > **[Type pattern](https://github.com/Brennian/Arceon/wiki/Patterns#type-pattern)**
@@ -17,6 +19,16 @@
 > **[Fractal pattern](https://github.com/Brennian/Arceon/wiki/Patterns#fractal-pattern)** - **UPDATED** 1.12
 
 > **[Cell pattern](https://github.com/Brennian/Arceon/wiki/Patterns#cell-pattern)** - **UPDATED** 1.12
+
+***
+
+## **Blend Pattern**
+
+**`#blend [mask]`**
+
+**Example:** `//set #blend`
+
+![](https://i.imgur.com/e5Twmcn.png)
 
 ***
 
