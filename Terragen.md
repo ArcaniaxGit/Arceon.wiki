@@ -12,7 +12,7 @@ Use any slab or snow patterns for the system to use slabs or snow layers for mor
 ***
 
 **Noise types:**
-> **Simplex**, **Fractal**, **Billowy**, **Ridged**, **Euclidean**, **Natural** and **Poly**
+> **Simplex**, **Fractal**, **Billowy**, **Ridged**, **Turbulence**, **Electric**, **Euclidean**, **Natural** and **Poly**
 
 **Zoom =** Scaling of the terrain, higher is more stretched out.
 
@@ -32,7 +32,7 @@ Use any slab or snow patterns for the system to use slabs or snow layers for mor
     
 * **-r flag** randomizes the cellular noises. 
  
-> **Fractal**, **Billowy** and **Ridged**
+> **Fractal**, **Billowy**, **Ridged**, **Turbulence** and **Electric**
     
 * **-n flag** adds more noise.
 
