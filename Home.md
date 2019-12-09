@@ -2,7 +2,7 @@
 
 > [Arceon **v0.2.5** ](https://www.patreon.com/posts/31366597) - [1.8-1.12] 🠜 **Recommended**
 
-> [Arceon **v0.2.4** ](https://www.patreon.com/posts/30786385) - [1.13+]
+> [Arceon **v0.2.5** ](https://www.patreon.com/posts/30786385) - [1.13]
 
 ## **General Commands**
 
@@ -16,15 +16,15 @@
 
 > **[Brushes](https://github.com/Brennian/Arceon/wiki/Brushes)**
 
-> **[Masks](https://github.com/Brennian/Arceon/wiki/Masks)** - **NEW** 1.12
+> **[Masks](https://github.com/Brennian/Arceon/wiki/Masks)** - **NEW**
 
-> **[Patterns](https://github.com/Brennian/Arceon/wiki/Patterns)** - **NEW** 1.12
+> **[Patterns](https://github.com/Brennian/Arceon/wiki/Patterns)** - **NEW**
 
 ## **Tools**
 
-> **[Smooth Snow tool](https://github.com/Brennian/Arceon/wiki/Smooth-Snow-Tool)** - **UPDATED** 1.12
+> **[Smooth Snow tool](https://github.com/Brennian/Arceon/wiki/Smooth-Snow-Tool)** - **UPDATED**
 
-> **[Smear tool](https://github.com/Brennian/Arceon/wiki/Smear-Tool)** - **UPDATED** 1.12
+> **[Smear tool](https://github.com/Brennian/Arceon/wiki/Smear-Tool)** - **UPDATED**
 
 > **[Roof tool](https://github.com/Brennian/Arceon/wiki/Roof-Tool)**
 
@@ -34,7 +34,7 @@
 
 > **[Loft tool](https://github.com/Brennian/Arceon/wiki/Loft-Tool)** 
 
-> **[Terragen](https://github.com/Brennian/Arceon/wiki/Terragen)** - **UPDATED** 1.12
+> **[Terragen](https://github.com/Brennian/Arceon/wiki/Terragen)** - **UPDATED**
 
 > **[Revolve tool](https://github.com/Brennian/Arceon/wiki/Revolve-Tool)**
 
@@ -44,6 +44,6 @@
 
 > **[Type Replace](https://github.com/Brennian/Arceon/wiki/Type-Replace)** 
 
-> **[Asset Placer](https://github.com/Brennian/Arceon/wiki/Asset-Placer)** - **1.12 ONLY** 
+> **[Asset Placer](https://github.com/Brennian/Arceon/wiki/Asset-Placer)** - **1.8-1.12 ONLY** 
 
-> **[Experimental tools](https://github.com/Brennian/Arceon/wiki/Experimental-tools)** - **1.12 ONLY**
+> **[Experimental tools](https://github.com/Brennian/Arceon/wiki/Experimental-tools)** - **NEW** 1.13
