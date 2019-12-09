@@ -2,7 +2,7 @@
 
 # **Overview**
 
-> **[Blend pattern](https://github.com/Brennian/Arceon/wiki/Patterns#blend-pattern)** - **NEW** 1.12
+> **[Blend pattern](https://github.com/Brennian/Arceon/wiki/Patterns#blend-pattern)** - **NEW**
 
 > **[Doubleplant pattern](https://github.com/Brennian/Arceon/wiki/Patterns#doubleplant-pattern)**
 
@@ -10,15 +10,15 @@
 
 ###  Noise patterns 
 
-> **[Turbulence pattern](https://github.com/Brennian/Arceon/wiki/Patterns#turbulence-pattern)** - **NEW** 1.12
+> **[Turbulence pattern](https://github.com/Brennian/Arceon/wiki/Patterns#turbulence-pattern)** - **NEW**
 
-> **[Electric pattern](https://github.com/Brennian/Arceon/wiki/Patterns#electric-pattern)** - **NEW** 1.12
+> **[Electric pattern](https://github.com/Brennian/Arceon/wiki/Patterns#electric-pattern)** - **NEW**
 
-> **[Voronoi pattern](https://github.com/Brennian/Arceon/wiki/Patterns#voronoi-pattern)** - **UPDATED** 1.12
+> **[Voronoi pattern](https://github.com/Brennian/Arceon/wiki/Patterns#voronoi-pattern)** - **UPDATED**
 
-> **[Fractal pattern](https://github.com/Brennian/Arceon/wiki/Patterns#fractal-pattern)** - **UPDATED** 1.12
+> **[Fractal pattern](https://github.com/Brennian/Arceon/wiki/Patterns#fractal-pattern)** - **UPDATED**
 
-> **[Cell pattern](https://github.com/Brennian/Arceon/wiki/Patterns#cell-pattern)** - **UPDATED** 1.12
+> **[Cell pattern](https://github.com/Brennian/Arceon/wiki/Patterns#cell-pattern)** - **UPDATED**
 
 ***
 
