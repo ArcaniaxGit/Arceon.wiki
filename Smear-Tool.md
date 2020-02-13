@@ -18,6 +18,9 @@ Negative amounts drag it back instead.
 
 ***
 
+### **Youtube Tutorial by MegRae:**
+[![youtube tutorial by MegRae](https://i.imgur.com/PRdPqyb.png)](https://www.youtube.com/watch?v=FPBYjxOvP1g)
+
 ## **Examples:**
 
 > **//smear 5** - looking NE
