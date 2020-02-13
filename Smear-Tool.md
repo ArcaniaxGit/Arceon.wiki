@@ -19,7 +19,7 @@ Negative amounts drag it back instead.
 ***
 
 ### **Youtube Tutorial by MegRae:**
-[![youtube tutorial by MegRae](https://i.imgur.com/PRdPqyb.png)](https://www.youtube.com/watch?v=FPBYjxOvP1g)
+[![youtube tutorial by MegRae](https://i.imgur.com/V0iP7M1.png)](https://www.youtube.com/watch?v=FPBYjxOvP1g)
 
 ## **Examples:**
 
