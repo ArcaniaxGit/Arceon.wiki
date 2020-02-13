@@ -31,7 +31,7 @@
 
 ***
 
-### **Youtube Tutorial:**
+### **Youtube Tutorial by MegRae:**
 [![youtube tutorial by MegRae](https://i.imgur.com/AQlFGwR.png)](https://www.youtube.com/watch?v=dCHRGray_UA)
 
 ### **Particle Preview:**
