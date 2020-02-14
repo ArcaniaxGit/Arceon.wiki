@@ -90,10 +90,13 @@ HeightDiff = Height difference between start and end.
 
 Block = Worldedit Pattern
 
-Size = diameter of the rock
+Size = diameter of the boulder
+
 Amount = smoothness from 0 to 5 (0 is low poly)
-Height = height of the rock
-Width = width of the rock
+
+Height = height of the boulder
+
+Width = width of the boulder
 
 **Flags:**
 
