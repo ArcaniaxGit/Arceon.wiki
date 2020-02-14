@@ -2,6 +2,8 @@
 
 # **Overview**
 
+> **[Cube brush](https://github.com/Brennian/Arceon/wiki/Brushes#cube-brush)** - **NEW**
+
 > **[Spike brush](https://github.com/Brennian/Arceon/wiki/Brushes#spike-brush)**
 
 > **[Vine brush](https://github.com/Brennian/Arceon/wiki/Brushes#vine-brush)**
@@ -12,7 +14,28 @@
 
 > **[Boulder brush](https://github.com/Brennian/Arceon/wiki/Brushes#boulder-brush)**
 
+***
 
+## **Cube Brush**
+
+**Permission:** `worldedit.brush.cube`
+
+**`/brush cube <block> [size] [snapeAngle] [height] [width]`**
+
+Creates cuboid shapes, 
+you can use [min],[max] for each size parameter.
+
+snapeAngle = angle intervals the cubes snap on (has to be a divisor of 360)
+
+**Flags:**
+
+ **-h flag** makes it hollow
+
+ **-c flag** makes the height centered
+
+ **-a flag** makes it angled based on your orientation
+
+![](https://i.imgur.com/afi15Rq.png)
 
 ***
 
@@ -24,9 +47,9 @@
 
 Uses convex selection.
 
-Start and end = sphere size of start and end.
+**Start and end =** sphere size of start and end.
 
-Length = Length of the spike.
+**Length =** Length of the spike.
 
 **Flags:**
 
@@ -67,12 +90,11 @@ Min and max data values between 0 and 8.
 **Permission:** `worldedit.brush.revolve`
 
 **`/brush revolve <amount> [start] [end] [heightDiff]`**
+> Uses cuboid selection.
 
-Uses cuboid selection.
+**Start and end =** angle of start and end in degrees.
 
-Start and end = angle of start and end in degrees.
-
-HeightDiff = Height difference between start and end.
+**HeightDiff =** Height difference between start and end.
 
 **Flags:**
 
@@ -88,15 +110,9 @@ HeightDiff = Height difference between start and end.
 
 **`/brush boulder <block> [size] [amount] [height] [width]`**
 
-Block = Worldedit Pattern
+you can use [min],[max] for each size parameter.
 
-Size = diameter of the boulder
-
-Amount = smoothness from 0 to 5 (0 is low poly)
-
-Height = height of the boulder
-
-Width = width of the boulder
+**Amount =** smoothness from 0 to 5 (0 is low poly)
 
 **Flags:**
 
