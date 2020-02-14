@@ -3,7 +3,7 @@
 
 # **Overview**
 
-> **[Wave Function Collapse](https://github.com/Brennian/Arceon/wiki/Experimental-tools#wave-function-collapse)** - **NEW 1.8-1.12 ONLY**
+> **[Wave Function Collapse](https://github.com/Brennian/Arceon/wiki/Experimental-tools#wave-function-collapse)** - **NEW** - **1.8-1.12 ONLY**
 
 > **[Render tool](https://github.com/Brennian/Arceon/wiki/Experimental-tools#render-tool)** - **1.8-1.12 ONLY**
 
