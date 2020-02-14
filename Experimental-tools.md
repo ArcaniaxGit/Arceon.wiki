@@ -16,7 +16,7 @@
 **Permission:** `worldedit.wfc`
 
 **`//wfc <size> [symmetry] [sample]`**
-Only works with cuboid selections.
+> Only works with cuboid selections.
 
 Creates a texture based on your selection.
 
