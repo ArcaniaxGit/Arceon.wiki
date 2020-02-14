@@ -16,8 +16,17 @@
 **Permission:** `worldedit.wfc`
 
 **`//wfc <size> [symmetry] [sample]`**
+Only works with cuboid selections.
 
-Creates a Wave Function Collapse with your selection.
+Creates a texture based on your selection.
+
+**symmetry =** allowed symmetries from 1 (no symmetry) to 8 (all mirrored / rotated variations).
+
+**sample =** sample size of the selection used.
+
+**Flags:**
+
+* **-s flag** makes it assume your selection is seamless.
 
 ![](https://i.imgur.com/cWyQMJs.gif)
 
