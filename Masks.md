@@ -2,6 +2,10 @@
 
 # **Overview**
 
+> **[Proximity mask](https://github.com/Brennian/Arceon/wiki/Masks#proximity-mask)** - **NEW**
+
+> **[Proximity3D mask](https://github.com/Brennian/Arceon/wiki/Masks#proximity3d-mask)** - **NEW**
+
 > **[Above mask](https://github.com/Brennian/Arceon/wiki/Masks#above-mask)**
 
 > **[Below mask](https://github.com/Brennian/Arceon/wiki/Masks#below-mask)**
@@ -16,9 +20,9 @@
 
 ###  Noise masks
 
-> **[Turbulence mask](https://github.com/Brennian/Arceon/wiki/Masks#turbulence-mask)** - **NEW**
+> **[Turbulence mask](https://github.com/Brennian/Arceon/wiki/Masks#turbulence-mask)**
 
-> **[Electric mask](https://github.com/Brennian/Arceon/wiki/Masks#electric-mask)** - **NEW**
+> **[Electric mask](https://github.com/Brennian/Arceon/wiki/Masks#electric-mask)**
 
 > **[Crack mask](https://github.com/Brennian/Arceon/wiki/Masks#crack-mask)**
 
@@ -27,6 +31,26 @@
 > **[Voronoi mask](https://github.com/Brennian/Arceon/wiki/Masks#voronoi-mask)**
 
 > **[Fractal mask](https://github.com/Brennian/Arceon/wiki/Masks#fractal-mask)**
+
+***
+
+## **Proximity Mask**
+
+**`#prox [mask] [distance]`**
+
+replace blocks within distance to the mask on the Y-axis.
+
+**Example:** `//replace #prox[wool][5] stone`
+
+***
+
+## **Proximity3D Mask**
+
+**`#prox3D [mask] [distance]`**
+
+replace blocks within distance to the mask.
+
+**Example:** `//replace #prox3D[wool][5] stone`
 
 ***
 
