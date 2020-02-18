@@ -35,7 +35,7 @@ snapeAngle = angle intervals the cubes snap on (has to be a divisor of 360)
 
  **-a flag** makes it angled based on your orientation
 
-![](https://i.imgur.com/afi15Rq.png)
+![](https://i.imgur.com/m0UJ7vg.png)
 
 ***
 
