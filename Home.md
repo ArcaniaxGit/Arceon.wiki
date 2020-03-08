@@ -14,9 +14,9 @@
 
 ***
 
-> **[Brushes](https://github.com/Brennian/Arceon/wiki/Brushes)** - **NEW** 1.12
+> **[Brushes](https://github.com/Brennian/Arceon/wiki/Brushes)** - **NEW**
 
-> **[Masks](https://github.com/Brennian/Arceon/wiki/Masks)** - **NEW** 1.12
+> **[Masks](https://github.com/Brennian/Arceon/wiki/Masks)** - **NEW**
 
 > **[Patterns](https://github.com/Brennian/Arceon/wiki/Patterns)**
 
@@ -46,4 +46,4 @@
 
 > **[Asset Placer](https://github.com/Brennian/Arceon/wiki/Asset-Placer)** - **1.8-1.12 ONLY** 
 
-> **[Experimental tools](https://github.com/Brennian/Arceon/wiki/Experimental-tools)** - **NEW** 1.12
+> **[Experimental tools](https://github.com/Brennian/Arceon/wiki/Experimental-tools)** - **NEW**
