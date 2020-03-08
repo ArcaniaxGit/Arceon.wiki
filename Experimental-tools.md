@@ -28,7 +28,7 @@ Creates a texture based on your selection.
 
 * **-s flag** makes it assume your selection is seamless.
 
-![](https://i.imgur.com/mazoXuD.png)
+![](https://i.imgur.com/9tXAq1C.png)
 
 ***
 
