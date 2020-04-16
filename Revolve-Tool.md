@@ -13,7 +13,7 @@ Uses cuboid selection.
 
 **Flags:**
 
- **-p flag** makes the rotations regular polygon shapes
+**-p flag** makes the rotations regular polygon shapes
 
  **-r flag** makes the rotation reversed
 
