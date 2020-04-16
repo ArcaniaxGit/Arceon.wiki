@@ -12,6 +12,5 @@ Creates a shadow inside of your selection based on where you are standing.
 
 > **//shadow 159:9**
 
-![](https://i.imgur.com/F7SQGjk.png)
-![](https://i.imgur.com/u4t2c5U.png)
+![](https://i.imgur.com/6UvjYB8.png)
 
