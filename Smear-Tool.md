@@ -2,7 +2,7 @@
 
 **Permission:** `worldedit.smear`
 
-**`//smear [amount]`**
+**`//smear [amount] [direction]`**
 
 Works with `//gsmask` so you can mask which blocks you want to smear.
 
