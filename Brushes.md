@@ -2,7 +2,7 @@
 
 # **Overview**
 
-> **[Cube brush](https://github.com/Brennian/Arceon/wiki/Brushes#cube-brush)** - **NEW**
+> **[Cube brush](https://github.com/Brennian/Arceon/wiki/Brushes#cube-brush)**
 
 > **[Spike brush](https://github.com/Brennian/Arceon/wiki/Brushes#spike-brush)**
 
@@ -10,7 +10,7 @@
 
 > **[Crop brush](https://github.com/Brennian/Arceon/wiki/Brushes#crop-brush)**
 
-> **[Revolve brush](https://github.com/Brennian/Arceon/wiki/Brushes#revolve-brush)**
+> **[Revolve brush](https://github.com/Brennian/Arceon/wiki/Brushes#revolve-brush)** - **UPDATED**
 
 > **[Boulder brush](https://github.com/Brennian/Arceon/wiki/Brushes#boulder-brush)**
 
@@ -99,6 +99,7 @@ Min and max data values between 0 and 8.
 **Flags:**
 
  **-p flag** makes the rotations regular polygon shapes
+ **-r flag** makes the rotation reversed
 
 ![](https://i.imgur.com/RTONfY0.png)
 
