@@ -99,6 +99,7 @@ Min and max data values between 0 and 8.
 **Flags:**
 
  **-p flag** makes the rotations regular polygon shapes
+
  **-r flag** makes the rotation reversed
 
 ![](https://i.imgur.com/RTONfY0.png)
