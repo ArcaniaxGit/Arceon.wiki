@@ -15,6 +15,8 @@ Uses cuboid selection.
 
  **-p flag** makes the rotations regular polygon shapes
 
+ **-r flag** makes the rotation reversed
+
 ***
 
 ### **Youtube Tutorial:**
