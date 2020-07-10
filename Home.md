@@ -6,7 +6,7 @@
 
 [**🠞 1.14+ Wiki**](https://github.com/Brennian/Arceon-1.14/wiki)
 
-> [Arceon **v0.1.0** ]() - [1.14+] 
+> [Arceon **v0.1.1** ]() - [1.14+] 
 
 
 ## **General Commands**
