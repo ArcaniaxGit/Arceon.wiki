@@ -1,4 +1,4 @@
-## **Downloads**
+## **Spigot Downloads**
 
 > [Arceon **v0.2.7** ](https://www.patreon.com/posts/36032272) - [1.8-1.12] 🠜 **Recommended**
 
