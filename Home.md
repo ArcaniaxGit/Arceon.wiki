@@ -1,6 +1,6 @@
 ## **Plugin Downloads**
 
-> [Arceon **v0.2.7** ](https://www.patreon.com/posts/36032272) - [1.8-1.12]
+> [Arceon **v0.2.8** ](https://www.patreon.com/posts/53067436) - [1.8-1.12]
 
 > [Arceon **v0.2.7** ](https://www.patreon.com/posts/36745503) - [1.13]
 
