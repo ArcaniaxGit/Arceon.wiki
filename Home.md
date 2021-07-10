@@ -1,3 +1,5 @@
+## [**Join the Discord server**](https://discordapp.com/invite/jpRVrjd)
+
 ## **Plugin Downloads**
 
 > [Arceon **v0.2.8** ](https://www.patreon.com/posts/53067436) - [1.8-1.12]
