@@ -25,21 +25,23 @@
 
 ***
 
-> **[Brushes](https://github.com/Brennian/Arceon/wiki/Brushes)** - **UPDATED**
+> **[Brushes](https://github.com/Brennian/Arceon/wiki/Brushes)**
 
 > **[Masks](https://github.com/Brennian/Arceon/wiki/Masks)**
 
-> **[Patterns](https://github.com/Brennian/Arceon/wiki/Patterns)**
+> **[Patterns](https://github.com/Brennian/Arceon/wiki/Patterns)** - **NEW PATTERN**
 
 ## **Tools**
 
-> **[Rope tool](https://github.com/Brennian/Arceon/wiki/Rope-Tool)** - **NEW**
+> **[Resize tool](https://github.com/Brennian/Arceon/wiki/Resize-Tool)** - **NEW**
 
-> **[Shadow tool](https://github.com/Brennian/Arceon/wiki/Shadow-Tool)** - **NEW**
+> **[Rope tool](https://github.com/Brennian/Arceon/wiki/Rope-Tool)**
+
+> **[Shadow tool](https://github.com/Brennian/Arceon/wiki/Shadow-Tool)**
 
 > **[Smooth Snow tool](https://github.com/Brennian/Arceon/wiki/Smooth-Snow-Tool)**
 
-> **[Smear tool](https://github.com/Brennian/Arceon/wiki/Smear-Tool)** - **UPDATED**
+> **[Smear tool](https://github.com/Brennian/Arceon/wiki/Smear-Tool)**
 
 > **[Roof tool](https://github.com/Brennian/Arceon/wiki/Roof-Tool)**
 
@@ -51,7 +53,7 @@
 
 > **[Terragen](https://github.com/Brennian/Arceon/wiki/Terragen)**
 
-> **[Revolve tool](https://github.com/Brennian/Arceon/wiki/Revolve-Tool)** - **UPDATED**
+> **[Revolve tool](https://github.com/Brennian/Arceon/wiki/Revolve-Tool)**
 
 > **[River tool](https://github.com/Brennian/Arceon/wiki/River-Tool)**
 
