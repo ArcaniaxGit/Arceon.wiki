@@ -27,9 +27,9 @@
 
 > **[Brushes](https://github.com/Brennian/Arceon/wiki/Brushes)**
 
-> **[Masks](https://github.com/Brennian/Arceon/wiki/Masks)**
+> **[Masks](https://github.com/Brennian/Arceon/wiki/Masks)** - **NEW MASK**
 
-> **[Patterns](https://github.com/Brennian/Arceon/wiki/Patterns)** - **NEW PATTERN**
+> **[Patterns](https://github.com/Brennian/Arceon/wiki/Patterns)**
 
 ## **Tools**
 
