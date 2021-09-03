@@ -33,7 +33,9 @@
 
 ## **Tools**
 
-> **[Resize tool](https://github.com/Brennian/Arceon/wiki/Resize-Tool)** - **NEW**
+> **[Arch tool](https://github.com/Brennian/Arceon/wiki/Arch-Tool)** - **NEW**
+
+> **[Resize tool](https://github.com/Brennian/Arceon/wiki/Resize-Tool)**
 
 > **[Rope tool](https://github.com/Brennian/Arceon/wiki/Rope-Tool)**
 
