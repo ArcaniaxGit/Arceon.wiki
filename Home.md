@@ -2,17 +2,17 @@
 
 ## **Plugin Downloads**
 
-> [Arceon **v0.2.8** ](https://www.patreon.com/posts/53067436) - [1.8-1.12]
+> [Arceon **v0.3.0** ](https://www.patreon.com/posts/55670360) - [1.8-1.12]
 
-> [Arceon **v0.2.7** ](https://www.patreon.com/posts/36745503) - [1.13]
+> [Arceon **v0.2.7** ](https://www.patreon.com/posts/36745503) - [1.13] - **Outdated**
 
 [**🠞 1.14+ Wiki**](https://github.com/Brennian/Arceon-1.14/wiki)
 
-> [Arceon Fawe **v0.1.6**](https://www.patreon.com/posts/48145913) - [1.14]
+> [Arceon Fawe **v0.1.6**](https://www.patreon.com/posts/48145913) - [1.14] - **Outdated**
 
 > [Arceon Fawe **v0.2.1**](https://www.patreon.com/posts/55403855) - [1.15+] 🠜 **Recommended**
 
-> [Arceon WorldEdit **v0.1.5**](https://www.patreon.com/posts/52224255) - [1.14+]
+> [Arceon WorldEdit **v0.1.5**](https://www.patreon.com/posts/52224255) - [1.14+] - **Outdated**
 
 
 ## **General Commands**
