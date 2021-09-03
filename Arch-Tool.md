@@ -5,7 +5,9 @@
 **`//arch <block> <width> [height] [PillarSize] [Amount] [ArchHeight]`**
 
 **PillarSize:** width of the pillars
+
 **Amount:** amount of arches that have to be made
+
 **ArchHeight:** % of the height
 
 
