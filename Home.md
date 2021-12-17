@@ -27,13 +27,15 @@
 
 > **[Brushes](https://github.com/Brennian/Arceon/wiki/Brushes)**
 
-> **[Masks](https://github.com/Brennian/Arceon/wiki/Masks)** - **NEW MASK**
+> **[Masks](https://github.com/Brennian/Arceon/wiki/Masks)**
 
 > **[Patterns](https://github.com/Brennian/Arceon/wiki/Patterns)**
 
 ## **Tools**
 
-> **[Arch tool](https://github.com/Brennian/Arceon/wiki/Arch-Tool)** - **NEW**
+> **[Color Replace](https://github.com/Brennian/Arceon/wiki/Color-Replace)** - **NEW**
+
+> **[Arch tool](https://github.com/Brennian/Arceon/wiki/Arch-Tool)**
 
 > **[Resize tool](https://github.com/Brennian/Arceon/wiki/Resize-Tool)**
 
