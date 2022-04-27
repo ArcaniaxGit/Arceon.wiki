@@ -10,7 +10,7 @@
 
 > [Arceon Fawe **v0.1.6**](https://www.patreon.com/posts/48145913) - [1.14] - **Outdated**
 
-> [Arceon Fawe **v0.3.4**](https://www.patreon.com/posts/62994170) - [1.15+] 🠜 **Recommended**
+> [Arceon Fawe **v0.3.5**](https://www.patreon.com/posts/65684405) - [1.15+] 🠜 **Recommended**
 
 > [Arceon WorldEdit **v0.1.5**](https://www.patreon.com/posts/52224255) - [1.14+] - **Outdated**
 
