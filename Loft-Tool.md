@@ -34,7 +34,7 @@
 ### **Youtube Tutorial by Shovel241:**
 [![youtube tutorial by Shovel241](https://img.youtube.com/vi/M1xydUNiwm0/mqdefault.jpg)](https://www.youtube.com/watch?v=M1xydUNiwm0)
 ### **Youtube Tutorial by MegRae:**
-[![youtube tutorial by MegRae](https://img.youtube.com/vi/dCHRGray_UA/mqdefault.jpg)](https://www.youtube.com/watch?v=dCHRGray_UA)
+[![youtube tutorial by MegRae](https://img.youtube.com/vi/nvIF5rIhrZs/mqdefault.jpg)](https://www.youtube.com/watch?v=nvIF5rIhrZs)
 
 
 ### **Particle Preview:**
