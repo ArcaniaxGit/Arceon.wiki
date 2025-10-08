@@ -2,18 +2,7 @@
 ## [**🠞 NEW Ducumentation**](https://arceon.gitbook.io/)
 
 
-
-
-
-
-
-
-
-
-
-
-
-
+# Legacy Documentation:
 
 
 ## [**Join the Discord server**](https://discordapp.com/invite/jpRVrjd)
