@@ -1,3 +1,6 @@
+# this documentation and links no longer get updated!
+## [**🠞 NEW Ducumentation**](https://arceon.gitbook.io/)
+
 ## [**Join the Discord server**](https://discordapp.com/invite/jpRVrjd)
 
 ## **Plugin Downloads**
@@ -6,7 +9,7 @@
 
 > [Arceon **v0.2.7** ](https://www.patreon.com/posts/36745503) - [1.13] - **Outdated**
 
-[**🠞 1.14+ Wiki**](https://github.com/Brennian/Arceon-1.14/wiki)
+[**🠞 1.14+ Wiki**](https://arceon.gitbook.io/)
 
 > [Arceon Fawe **v0.4.5**](https://www.patreon.com/posts/arceon-v0-4-5-1-105618377) - [1.16+] 🠜 **Recommended**
 
